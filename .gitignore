@@ -1,0 +1,10 @@
+# Test output files
+result.pcap
+check.pcap
+
+# Maven build output
+java/target/
+
+# OS
+.DS_Store
+Thumbs.db
